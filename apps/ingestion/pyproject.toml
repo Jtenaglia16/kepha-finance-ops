@@ -1,0 +1,25 @@
+[tool.poetry]
+name = "kepha-ingestion"
+version = "0.1.0"
+description = "QuickBooks Online ingestion service for Kepha Finance Ops"
+authors = ["Kepha Team <dev@kepha.local>"]
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.115.0"
+uvicorn = { extras = ["standard"], version = "^0.30.0" }
+httpx = "^0.27.0"
+psycopg = { version = "^3.2.0", extras = ["binary"] }
+pydantic-settings = "^2.4.0"
+apscheduler = "^3.10.4"
+cryptography = "^43.0.0"
+python-multipart = "^0.0.9"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.2"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"
